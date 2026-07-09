@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python \"C:\\\\Users\\\\이재우\\\\OneDrive - 가톨릭대학교\\\\바탕 화면\\\\bmi_calculator\\\\bmi_calculator_gui.py\")"
+    ]
+  }
+}
